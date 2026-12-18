@@ -42,17 +42,19 @@ Partial Class frmSplash
         pnlTopAccent.BackColor = Color.Gold
         pnlTopAccent.Dock = DockStyle.Top
         pnlTopAccent.Location = New Point(0, 0)
+        pnlTopAccent.Margin = New Padding(2, 2, 2, 2)
         pnlTopAccent.Name = "pnlTopAccent"
-        pnlTopAccent.Size = New Size(914, 8)
+        pnlTopAccent.Size = New Size(640, 5)
         pnlTopAccent.TabIndex = 0
         ' 
         ' lblTitle
         ' 
         lblTitle.Font = New Font("Segoe UI", 26F)
         lblTitle.ForeColor = Color.Gold
-        lblTitle.Location = New Point(54, 65)
+        lblTitle.Location = New Point(38, 39)
+        lblTitle.Margin = New Padding(2, 0, 2, 0)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(765, 65)
+        lblTitle.Size = New Size(536, 39)
         lblTitle.TabIndex = 1
         lblTitle.Text = "HOTEL MANAGEMENT SYSTEM"
         lblTitle.TextAlign = ContentAlignment.MiddleCenter
@@ -61,9 +63,10 @@ Partial Class frmSplash
         ' 
         lblSubtitle.Font = New Font("Segoe UI", 12F)
         lblSubtitle.ForeColor = Color.White
-        lblSubtitle.Location = New Point(109, 144)
+        lblSubtitle.Location = New Point(76, 86)
+        lblSubtitle.Margin = New Padding(2, 0, 2, 0)
         lblSubtitle.Name = "lblSubtitle"
-        lblSubtitle.Size = New Size(547, 59)
+        lblSubtitle.Size = New Size(383, 35)
         lblSubtitle.TabIndex = 2
         lblSubtitle.Text = "Comfort . Luxary . Excellence"
         lblSubtitle.TextAlign = ContentAlignment.MiddleCenter
@@ -72,9 +75,10 @@ Partial Class frmSplash
         ' 
         lblStatus.Font = New Font("Segoe UI", 10F)
         lblStatus.ForeColor = Color.White
-        lblStatus.Location = New Point(233, 213)
+        lblStatus.Location = New Point(163, 128)
+        lblStatus.Margin = New Padding(2, 0, 2, 0)
         lblStatus.Name = "lblStatus"
-        lblStatus.Size = New Size(249, 38)
+        lblStatus.Size = New Size(174, 23)
         lblStatus.TabIndex = 3
         lblStatus.Text = "Initializing System"
         lblStatus.TextAlign = ContentAlignment.MiddleCenter
@@ -84,16 +88,18 @@ Partial Class frmSplash
         lblDots.AutoSize = True
         lblDots.Font = New Font("Segoe UI", 14F)
         lblDots.ForeColor = Color.Gold
-        lblDots.Location = New Point(441, 210)
+        lblDots.Location = New Point(309, 126)
+        lblDots.Margin = New Padding(2, 0, 2, 0)
         lblDots.Name = "lblDots"
-        lblDots.Size = New Size(41, 38)
+        lblDots.Size = New Size(28, 25)
         lblDots.TabIndex = 4
         lblDots.Text = "...."
         ' 
         ' picSpinner
         ' 
         picSpinner.BackColor = Color.Transparent
-        picSpinner.Location = New Point(285, 268)
+        picSpinner.Location = New Point(192, 153)
+        picSpinner.Margin = New Padding(2, 2, 2, 2)
         picSpinner.Name = "picSpinner"
         picSpinner.Size = New Size(60, 60)
         picSpinner.SizeMode = PictureBoxSizeMode.CenterImage
@@ -105,9 +111,10 @@ Partial Class frmSplash
         lblCheck.AutoSize = True
         lblCheck.Font = New Font("Segoe UI", 30F)
         lblCheck.ForeColor = Color.ForestGreen
-        lblCheck.Location = New Point(365, 251)
+        lblCheck.Location = New Point(256, 151)
+        lblCheck.Margin = New Padding(2, 0, 2, 0)
         lblCheck.Name = "lblCheck"
-        lblCheck.Size = New Size(117, 81)
+        lblCheck.Size = New Size(78, 54)
         lblCheck.TabIndex = 6
         lblCheck.Text = "✅"
         lblCheck.Visible = False
@@ -116,9 +123,10 @@ Partial Class frmSplash
         ' 
         lblWelcome.Font = New Font("Segoe UI", 12F)
         lblWelcome.ForeColor = Color.Gold
-        lblWelcome.Location = New Point(187, 353)
+        lblWelcome.Location = New Point(127, 226)
+        lblWelcome.Margin = New Padding(2, 0, 2, 0)
         lblWelcome.Name = "lblWelcome"
-        lblWelcome.Size = New Size(459, 38)
+        lblWelcome.Size = New Size(321, 23)
         lblWelcome.TabIndex = 7
         lblWelcome.Text = "Welcome to Hotel Management System"
         lblWelcome.TextAlign = ContentAlignment.MiddleCenter
@@ -129,9 +137,10 @@ Partial Class frmSplash
         lblVersion.AutoSize = True
         lblVersion.Font = New Font("Segoe UI", 10F)
         lblVersion.ForeColor = Color.White
-        lblVersion.Location = New Point(746, 441)
+        lblVersion.Location = New Point(522, 265)
+        lblVersion.Margin = New Padding(2, 0, 2, 0)
         lblVersion.Name = "lblVersion"
-        lblVersion.Size = New Size(107, 28)
+        lblVersion.Size = New Size(77, 19)
         lblVersion.TabIndex = 8
         lblVersion.Text = "Version 1.0"
         ' 
@@ -139,9 +148,10 @@ Partial Class frmSplash
         ' 
         lblCopyright.AutoSize = True
         lblCopyright.ForeColor = Color.DarkGreen
-        lblCopyright.Location = New Point(441, 441)
+        lblCopyright.Location = New Point(309, 265)
+        lblCopyright.Margin = New Padding(2, 0, 2, 0)
         lblCopyright.Name = "lblCopyright"
-        lblCopyright.Size = New Size(288, 25)
+        lblCopyright.Size = New Size(189, 15)
         lblCopyright.TabIndex = 9
         lblCopyright.Text = "©2026 Hotel Management System"
         ' 
@@ -151,10 +161,10 @@ Partial Class frmSplash
         ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.CadetBlue
-        ClientSize = New Size(914, 480)
+        ClientSize = New Size(640, 288)
         Controls.Add(lblCopyright)
         Controls.Add(lblVersion)
         Controls.Add(lblWelcome)
@@ -166,6 +176,7 @@ Partial Class frmSplash
         Controls.Add(lblTitle)
         Controls.Add(pnlTopAccent)
         FormBorderStyle = FormBorderStyle.None
+        Margin = New Padding(2, 2, 2, 2)
         Name = "frmSplash"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Hotel Management System"
